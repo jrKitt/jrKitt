@@ -95,15 +95,6 @@ IT NETWORK is an Udon Thani–based IT solutions company providing IT equipment 
 
 ---
 
-## Current Focus
-
-- Delivering freelance web and mobile projects end to end
-- Designing maintainable backend architecture with Express and Elysia.js
-- Improving deployment workflows with Vercel and DigitalOcean
-- Contributing to open-source developer tooling in Go
-
----
-
 ## Contact
 
 - **Portfolio:** [https://jrkitt.com](https://jrkitt.com)
