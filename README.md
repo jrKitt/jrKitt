@@ -69,10 +69,10 @@ IT NETWORK is an Udon Thani–based IT solutions company providing IT equipment 
 ## Featured Projects
 
 ### Products & Platforms
-
-- **[COMSCIKKU](https://github.com/jrKitt/comscikku)** · [Live](https://comscikku.dev) — Community web platform for Computer Science developers at KKU. Built with Next.js and TypeScript.
-- **[MobiStock](https://github.com/jrKitt/MobiStock)** · [Live](https://mobistock.jrkitt.com) — DBMS-focused inventory and stock management web application.
-- **[SMOCP.COM](https://github.com/jrKitt/SMOCP.COM)** · [Live](https://smocpcom.vercel.app) — Student organization platform for communication and operations. *(Role: Project Manager)*
+- **[DLTKHONKAEN](https://github.com/jrKitt)** . [Live](https://dlt-khonkaen.com/)
+- **[COMSCIKKU](https://github.com/jrKitt/comscikku)** · [Archive](https://comscikku.dev) — Community web platform for Computer Science developers at KKU. Built with Next.js and TypeScript.
+- **[MobiStock](https://github.com/jrKitt/MobiStock)** · [Archive](https://mobistock.jrkitt.com) — DBMS-focused inventory and stock management web application.
+- **[SMOCP.COM](https://github.com/jrKitt/SMOCP.COM)** · [Live](https://smocp.com) — Student organization platform for communication and operations. *(Role: Project Manager)*
 - **[Nurse Plus](https://github.com/B-bsw/nurse-plus)** — Nurse scheduling and management platform for hospital operations. *(Role: Project Manager)*
 - **[KKU Volunteer](https://github.com/jrKitt/KKUVALONTEER)** · [Live](https://www.kkuvalonteer.jrkitt.com) — Volunteer-activity management system supporting scholarship eligibility tracking for KKU students.
 - **[jrKitt's Lab](https://github.com/jrKitt/PrivateWS)** · [Live](https://clouds.jrkitt.com/) — Cloud-style personal file storage web application.
